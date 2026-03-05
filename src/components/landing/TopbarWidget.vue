@@ -48,7 +48,7 @@ function smoothScroll(id) {
             </li>
         </ul>
         <div class="flex border-t lg:border-t-0 border-surface py-4 lg:py-0 mt-4 lg:mt-0 gap-2">
-            <Button as="a" label="Entrar" href="https://painel.shopb2b.com.br" rounded target="_blank"></Button>
+            <Button as="a" label="Entrar" href="https://painel.fajatech.com.br" rounded target="_blank"></Button>
         </div>
     </div>
 </template>

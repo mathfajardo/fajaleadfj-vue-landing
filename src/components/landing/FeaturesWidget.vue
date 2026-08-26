@@ -140,10 +140,10 @@
                             style="width: 3.5rem; height: 3.5rem; border-radius: 10px">
                             <i class="pi pi-fw pi-eye text-2xl! text-purple-700"></i>
                         </div>
-                        <div class="mt-6 mb-1 text-surface-900 dark:text-surface-0 text-xl font-semibold">IA Treinada
-                            para seu Negócio</div>
-                        <span class="text-surface-600 dark:text-surface-200"> Cada cliente recebe uma IA personalizada
-                            conforme seu modelo de atendimento e vendas.</span>
+                        <div class="mt-6 mb-1 text-surface-900 dark:text-surface-0 text-xl font-semibold">Suporte
+                            técnico</div>
+                        <span class="text-surface-600 dark:text-surface-200"> Qualquer duvida que tiver, temos suporte
+                            especializado para ajudar na sua aplicação.</span>
                     </div>
                 </div>
             </div>
